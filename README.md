@@ -1,0 +1,40 @@
+# Portafolio de landing pages
+
+Páginas de muestra para negocios de Chinácota (Norte de Santander), diseñadas por María Zulay Núñez.
+
+## Páginas
+
+- **Estudio Brillo**: peluquería y salón de belleza → `peluqueria/`
+- **Hotel Mirador del Valle**: hotel con reservas por WhatsApp → `hotel/`
+
+Son negocios de ejemplo. Los precios, horarios y teléfonos son ficticios.
+
+## Estructura
+
+```
+portafolio-landing-pages/
+├── index.html          Página principal del portafolio
+├── css/styles.css
+├── peluqueria/
+│   ├── index.html      Estructura y textos
+│   ├── css/styles.css  Colores, tamaños y efectos al pasar el cursor
+│   └── js/main.js      Año automático, desplazamiento suave y secciones que aparecen al bajar
+└── hotel/
+    ├── index.html
+    ├── css/styles.css
+    └── js/main.js
+```
+
+## Tecnologías
+
+HTML, CSS y JavaScript, sin librerías.
+
+## Publicar con GitHub Pages
+
+1. En el repositorio, ir a **Settings → Pages**.
+2. En **Source**, escoger la rama `main` y la carpeta `/ (root)`.
+3. Guardar. La página queda en `https://zulay02.github.io/portafolio-landing-pages/`.
+
+## Créditos
+
+Fotos de [Unsplash](https://unsplash.com), de uso gratuito.

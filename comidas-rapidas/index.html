@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Antojo Express · Comidas rápidas en Chinácota</title>
+<meta name="description" content="Hamburguesas, perros, salchipapas y combos con domicilio en Chinácota. Pide por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800;900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="demo">Página de muestra · diseño de portafolio de María Zulay Núñez</div>
+
+<header class="site-header">
+<div class="wrap">
+<a class="logo" href="#inicio"><span class="logo-mark">EA</span><span class="logo-name">El Antojo Express</span></a>
+<nav class="nav" aria-label="Menú principal">
+<a href="#menu">Menú</a>
+<a href="#pedir">Cómo pedir</a>
+<a href="#ubicacion">Ubicación</a>
+<a href="#preguntas">Preguntas</a>
+<a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20hacer%20un%20pedido">Pedir a domicilio</a>
+</nav>
+</div>
+</header>
+
+<section id="inicio" class="hero">
+<div class="wrap hero-grid">
+<div class="hero-text">
+<p class="pill">Domicilios en Chinácota</p>
+<h1>Antojo resuelto, <span class="hl">calientico</span> y a tu puerta</h1>
+<p class="lead">Hamburguesas, perros, salchipapas y combos hechos al momento. Pide por WhatsApp o ven al local.</p>
+<div class="btns">
+<a class="btn btn-wa" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20hacer%20un%20pedido"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+<a class="btn btn-line" href="#menu">Ver menú</a>
+</div>
+</div>
+<div class="hero-photo box"><div class="photo"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1000&q=80" alt="Hamburguesa con lechuga y tomate"></div></div>
+</div>
+</section>
+
+<section class="strip">
+<div class="wrap strip-grid">
+<p>Domicilio: $3.000 en el casco urbano</p>
+<p>Horario: todos los días desde las 4:00 p. m.</p>
+<p>Pagos: efectivo, Nequi y Daviplata</p>
+<p>Para llevar y en el local</p>
+</div>
+</section>
+
+<section id="menu" class="menu reveal">
+<div class="wrap">
+<h2 class="title center">Nuestro menú</h2>
+<p class="subtitle center">Elige una categoría y pide con un toque.</p>
+<div class="filters" role="group" aria-label="Filtrar el menú">
+<button type="button" class="filter" data-cat="todo" aria-pressed="true">Todo</button>
+<button type="button" class="filter" data-cat="hamburguesas" aria-pressed="false">Hamburguesas</button>
+<button type="button" class="filter" data-cat="perros" aria-pressed="false">Perros calientes</button>
+<button type="button" class="filter" data-cat="salchipapas" aria-pressed="false">Salchipapas</button>
+<button type="button" class="filter" data-cat="picadas" aria-pressed="false">Picadas</button>
+<button type="button" class="filter" data-cat="combos" aria-pressed="false">Combos</button>
+<button type="button" class="filter" data-cat="bebidas" aria-pressed="false">Bebidas</button>
+</div>
+<div class="grid">
+<article class="dish box" data-item="hamburguesas">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=700&q=80" alt="Hamburguesa clásica"></div>
+<div class="dish-body">
+<p class="tag">Hamburguesas</p>
+<h3>Hamburguesa clásica</h3>
+<p>Carne de res, queso, lechuga, tomate y salsas de la casa.</p>
+<div class="dish-foot"><p class="price">$15.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Hamburguesa%20cl%C3%A1sica">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="hamburguesas">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?auto=format&fit=crop&w=700&q=80" alt="Hamburguesa doble"></div>
+<div class="dish-body">
+<p class="tag">Hamburguesas</p>
+<h3>Hamburguesa doble</h3>
+<p>Dos carnes, doble queso, tocineta y cebolla caramelizada.</p>
+<div class="dish-foot"><p class="price">$22.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Hamburguesa%20doble">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="perros">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1638368593249-7cadb261e8b3?auto=format&fit=crop&w=700&q=80" alt="Perro sencillo"></div>
+<div class="dish-body">
+<p class="tag">Perros calientes</p>
+<h3>Perro sencillo</h3>
+<p>Salchicha americana, papitas ripio y salsas.</p>
+<div class="dish-foot"><p class="price">$9.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Perro%20sencillo">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="perros">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1612392166886-ee8475b03af2?auto=format&fit=crop&w=700&q=80" alt="Perro especial"></div>
+<div class="dish-body">
+<p class="tag">Perros calientes</p>
+<h3>Perro especial</h3>
+<p>Con queso gratinado, tocineta y huevo de codorniz.</p>
+<div class="dish-foot"><p class="price">$14.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Perro%20especial">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="salchipapas">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=80" alt="Salchipapa"></div>
+<div class="dish-body">
+<p class="tag">Salchipapas</p>
+<h3>Salchipapa</h3>
+<p>Papas a la francesa con salchicha, queso y salsas.</p>
+<div class="dish-foot"><p class="price">$12.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Salchipapa">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="picadas">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=700&q=80" alt="Picada para compartir"></div>
+<div class="dish-body">
+<p class="tag">Picadas</p>
+<h3>Picada para compartir</h3>
+<p>Carne, chorizo, pollo, papa criolla y arepa. Para 3 personas.</p>
+<div class="dish-foot"><p class="price">$38.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Picada%20para%20compartir">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="combos">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1763689389824-dd2cea2e5772?auto=format&fit=crop&w=700&q=80" alt="Combo personal"></div>
+<div class="dish-body">
+<p class="tag">Combos</p>
+<h3>Combo personal</h3>
+<p>Hamburguesa clásica, papas y gaseosa.</p>
+<div class="dish-foot"><p class="price">$20.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Combo%20personal">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="combos">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1767065703793-7012f5fced19?auto=format&fit=crop&w=700&q=80" alt="Combo familiar"></div>
+<div class="dish-body">
+<p class="tag">Combos</p>
+<h3>Combo familiar</h3>
+<p>4 hamburguesas, papas grandes y gaseosa de 1,5 litros.</p>
+<div class="dish-foot"><p class="price">$55.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Combo%20familiar">Pedir</a></div>
+</div>
+</article>
+<article class="dish box" data-item="bebidas">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1544241907-f3f1f5ded15a?auto=format&fit=crop&w=700&q=80" alt="Gaseosas y jugos"></div>
+<div class="dish-body">
+<p class="tag">Bebidas</p>
+<h3>Gaseosas y jugos</h3>
+<p>Gaseosas personales y jugos naturales en agua o en leche.</p>
+<div class="dish-foot"><p class="price">Desde $3.000</p><a class="btn btn-wa btn-small" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20pedir%3A%20Gaseosas%20y%20jugos">Pedir</a></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="combo reveal">
+<div class="wrap combo-row">
+<div>
+<p class="kicker">Combo del día</p>
+<h2>Combo Antojo</h2>
+<p>Hamburguesa clásica, papas y gaseosa por $20.000. Válido de lunes a jueves.</p>
+</div>
+<a class="btn btn-main" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20el%20combo%20del%20d%C3%ADa">Quiero el combo</a>
+</div>
+</section>
+
+<section id="pedir" class="reveal">
+<div class="wrap">
+<h2 class="title center" style="margin-bottom:48px">Pedir es fácil</h2>
+<div class="grid">
+<div class="step box"><span class="step-num">1</span><h3>Elige del menú</h3><p>Toca "Pedir" en lo que se te antoje.</p></div>
+<div class="step box"><span class="step-num">2</span><h3>Envía tu dirección</h3><p>Por WhatsApp te confirmamos el total y el tiempo de entrega.</p></div>
+<div class="step box"><span class="step-num">3</span><h3>Disfruta</h3><p>Recíbelo caliente en tu casa o recógelo en el local.</p></div>
+</div>
+</div>
+</section>
+
+<section id="ubicacion" class="dark reveal">
+<div class="wrap visit">
+<div>
+<h2 class="title light">Visítanos</h2>
+<p><strong class="hl">Dirección</strong><br>Calle principal, centro de Chinácota</p>
+<p><strong class="hl">Horario</strong><br>Lunes a jueves: 4:00 p. m. a 11:00 p. m.<br>Viernes a domingo: 4:00 p. m. a 12:00 a. m.</p>
+<p><strong class="hl">WhatsApp</strong><br>300 000 0000</p>
+</div>
+<iframe class="map" title="Mapa de Chinácota" loading="lazy" src="https://www.google.com/maps?q=Chin%C3%A1cota,+Norte+de+Santander&output=embed"></iframe>
+</div>
+</section>
+
+<section class="reveal">
+<div class="wrap">
+<h2 class="title center" style="margin-bottom:48px">Lo que dicen nuestros clientes</h2>
+<div class="grid">
+<figure class="quote box"><blockquote>Aquí van los comentarios reales de los clientes del negocio, con su permiso.</blockquote><figcaption>Nombre del cliente · Barrio</figcaption></figure>
+<figure class="quote box"><blockquote>También se pueden copiar las mejores reseñas de Google Maps del negocio.</blockquote><figcaption>Nombre del cliente · Barrio</figcaption></figure>
+<figure class="quote box"><blockquote>Las opiniones reales dan confianza a quien visita la página por primera vez.</blockquote><figcaption>Nombre del cliente · Barrio</figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="preguntas" class="soft-bg reveal">
+<div class="wrap">
+<h2 class="title center" style="margin-bottom:40px">Preguntas frecuentes</h2>
+<div class="faq">
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="true" aria-controls="faq-c0"><span>¿Hasta dónde llegan los domicilios?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c0">Llegamos a todo el casco urbano de Chinácota. El domicilio cuesta $3.000.</p>
+</div>
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-c1"><span>¿Cuánto se demora mi pedido?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c1" hidden>Normalmente entre 25 y 40 minutos, según la hora y la distancia. Te lo confirmamos al pedir.</p>
+</div>
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-c2"><span>¿Qué medios de pago reciben?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c2" hidden>Recibimos efectivo, Nequi, Daviplata y transferencia.</p>
+</div>
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-c3"><span>¿Puedo personalizar mi pedido?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c3" hidden>Sí. Dinos qué quieres sin o con extra, por ejemplo sin cebolla o con doble queso.</p>
+</div>
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-c4"><span>¿Tienen opciones para niños?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c4" hidden>Sí, tenemos mini hamburguesa con papas y jugo para los más pequeños.</p>
+</div>
+<div class="faq-item">
+<button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-c5"><span>¿Atienden pedidos grandes?</span><span class="sign" aria-hidden="true">+</span></button>
+<p class="faq-a" id="faq-c5" hidden>Sí. Escríbenos con un día de anticipación para cumpleaños y reuniones.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="cta reveal">
+<div class="wrap center">
+<h2 class="title">¿Ya te dio hambre?</h2>
+<p class="subtitle">Escríbenos y en minutos tu pedido va en camino.</p>
+<a class="btn btn-main" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20hacer%20un%20pedido"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg> Hacer mi pedido</a>
+</div>
+</section>
+
+<footer class="site-footer">
+<div class="wrap">
+<p>© <span id="year">2026</span> El Antojo Express · Comidas rápidas en Chinácota</p>
+<p>Página de muestra diseñada por María Zulay Núñez · Fotos: <a href="https://unsplash.com">Unsplash</a></p>
+</div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/573000000000?text=Hola%2C%20quiero%20hacer%20un%20pedido" aria-label="Escribir por WhatsApp">
+<svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>

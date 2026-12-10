@@ -6,6 +6,9 @@ Páginas de muestra para negocios de Chinácota (Norte de Santander), diseñadas
 
 - **Estudio Brillo**: peluquería y salón de belleza → `peluqueria/`
 - **Hotel Mirador del Valle**: hotel con reservas por WhatsApp → `hotel/`
+- **El Antojo Express**: comidas rápidas con menú filtrable y domicilios → `comidas-rapidas/`
+- **Luna Accesorios**: tienda de accesorios con catálogo por categorías → `accesorios/`
+- **Asesoría Tributaria Norte**: asesor tributario con planes y formulario a WhatsApp → `asesor-tributario/`
 
 Son negocios de ejemplo. Los precios, horarios y teléfonos son ficticios.
 
@@ -18,11 +21,11 @@ portafolio-landing-pages/
 ├── peluqueria/
 │   ├── index.html      Estructura y textos
 │   ├── css/styles.css  Colores, tamaños y efectos al pasar el cursor
-│   └── js/main.js      Año automático, desplazamiento suave y secciones que aparecen al bajar
-└── hotel/
-    ├── index.html
-    ├── css/styles.css
-    └── js/main.js
+│   └── js/main.js      Año automático, secciones que aparecen al bajar, filtros y preguntas frecuentes
+├── hotel/
+├── comidas-rapidas/
+├── accesorios/
+└── asesor-tributario/      (todas con index.html, css/styles.css y js/main.js)
 ```
 
 ## Tecnologías

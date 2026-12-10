@@ -81,3 +81,7 @@ header { position: relative; }
   .hero .wrap { padding-top: 40px; padding-bottom: 56px; }
   .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
 }
+
+.logo{display:block;line-height:0}
+.logo img{height:64px;width:auto}
+@media (max-width:760px){.logo img{height:52px}}

@@ -85,3 +85,6 @@ header { position: relative; }
 .logo{display:block;line-height:0}
 .logo img{height:88px;width:auto}
 @media (max-width:760px){.logo img{height:76px}}
+.btn-audio{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:10px 18px;border-radius:999px;border:2px solid #E8B44C;background:transparent;color:#FBF6F2;font:inherit;font-weight:600;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn-audio:hover,.btn-audio[aria-pressed="true"]{background:#E8B44C;color:#3A1730;transform:translateY(-2px)}
+.btn-audio:focus-visible{outline:3px solid #fff;outline-offset:3px}

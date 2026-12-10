@@ -61,3 +61,13 @@ if ('IntersectionObserver' in window) {
     seccion.classList.add('visible');
   });
 }
+
+// Saludo de bienvenida en audio
+(function(){
+  var b=document.getElementById('btn-audio'), a=document.getElementById('audio-bienvenida');
+  if(!b||!a) return;
+  var t=b.querySelector('span');
+  function set(on){ b.setAttribute('aria-pressed', on?'true':'false'); t.textContent = on?'Pausar bienvenida':'Escuchar bienvenida'; }
+  b.addEventListener('click', function(){ if(a.paused){ a.play(); set(true); } else { a.pause(); set(false); } });
+  a.addEventListener('ended', function(){ a.currentTime=0; set(false); });
+})();

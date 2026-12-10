@@ -39,6 +39,11 @@ h2.title { margin: 0 0 12px; font-size: clamp(32px, 4.5vw, 48px); line-height: 1
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
 .nav a { color: inherit; text-decoration: none; font-weight: 800; padding: 10px 0; transition: color .3s ease; }
 .nav a:hover { color: var(--nav-hover); }
+.nav a.btn { padding: 11px 22px; }
+.nav a.btn-main { color: var(--on-primary); }
+.nav a.btn-wa { color: #FFFFFF; }
+.nav a.btn-main:hover, .nav a.btn-main:focus-visible { color: var(--dark); }
+.nav a.btn-wa:hover, .nav a.btn-wa:focus-visible { color: #1F7A4A; }
 
 /* Botones */
 .btn {

@@ -83,5 +83,5 @@ header { position: relative; }
 }
 
 .logo{display:block;line-height:0}
-.logo img{height:64px;width:auto}
-@media (max-width:760px){.logo img{height:52px}}
+.logo img{height:88px;width:auto}
+@media (max-width:760px){.logo img{height:76px}}

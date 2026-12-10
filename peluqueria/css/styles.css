@@ -1,27 +1,27 @@
 *{box-sizing:border-box}
-body{margin:0;background:#FBF6F2;color:#2A1A24;font-family:'Nunito Sans',system-ui,sans-serif;font-size:19px;line-height:1.6}
+body{margin:0;background:#FBF6F2;color:#2A1A24;font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 img{display:block;max-width:100%}
 a{color:#7A2E4D}
 .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
 h1,h2,.logo{font-family:'Playfair Display',Georgia,serif}
-h2{font-size:clamp(30px,4.5vw,44px);color:#3A1730;margin:0 0 12px;line-height:1.2}
-h3{margin:0;font-size:23px;color:#3A1730}
-.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:20px;padding:16px 28px;border-radius:999px;text-decoration:none;min-height:48px}
+h2{font-size:clamp(26px,4vw,40px);color:#3A1730;margin:0 0 12px;line-height:1.2}
+h3{margin:0;font-size:21px;color:#3A1730}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px;padding:13px 26px;border-radius:999px;text-decoration:none;min-height:48px}
 .btn-main{background:#F2C6B4;color:#3A1730}
 .btn-line{color:#FBF6F2;border:2px solid #F3E6EC}
 .btn-dark{background:#3A1730;color:#FBF6F2}
 .demo{background:#F2C6B4;color:#3A1730;text-align:center;font-size:16px;font-weight:700;padding:8px 16px}
 header{background:#3A1730;color:#FBF6F2}
 .nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1160px;margin:0 auto}
-.logo{font-size:28px;font-weight:700}
+.logo{font-size:25px;font-weight:700}
 .nav nav{display:flex;flex-wrap:wrap;gap:24px;font-weight:600;font-size:18px}
 .nav nav a{color:#FBF6F2;text-decoration:none}
 .hero{background:#3A1730;color:#FBF6F2}
 .hero .wrap{display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding-top:56px;padding-bottom:88px}
 .hero-text{flex:1 1 440px;display:flex;flex-direction:column;gap:24px}
 .kicker{margin:0;font-size:17px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#F2C6B4}
-.hero h1{margin:0;font-size:clamp(36px,6vw,58px);line-height:1.1}
-.hero p.lead{margin:0;font-size:21px;color:#F3E6EC;max-width:520px}
+.hero h1{margin:0;font-size:clamp(30px,5.5vw,52px);line-height:1.1}
+.hero p.lead{margin:0;font-size:19px;color:#F3E6EC;max-width:520px}
 .btns{display:flex;flex-wrap:wrap;gap:16px}
 .hero-img{flex:1 1 360px;max-width:460px;aspect-ratio:4/5;border-radius:28px;overflow:hidden}
 .hero-img img{width:100%;height:100%;object-fit:cover}
@@ -64,3 +64,20 @@ footer a{color:#F3E6EC}
 .js .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
 .js .reveal.visible{opacity:1;transform:none}
 @media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none}}
+
+/* Tamaños normales y menú plegable en el celular */
+.menu-toggle { display: none; align-items: center; gap: 8px; background: transparent; color: inherit; border: 2px solid currentColor; border-radius: 12px; padding: 8px 14px; min-height: 44px; font: inherit; font-weight: 800; cursor: pointer; }
+header { position: relative; }
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  section.block { padding: 56px 0; }
+  .nav { flex-wrap: nowrap; padding: 10px 20px; }
+  .logo { font-size: 21px; }
+  .menu-toggle { display: inline-flex; }
+  .nav nav { display: none; position: absolute; left: 0; right: 0; top: 100%; z-index: 10; flex-direction: column; gap: 0; padding: 8px 20px 18px; background: #3A1730; box-shadow: 0 12px 24px rgba(0, 0, 0, .2); }
+  header.open .nav nav { display: flex; }
+  .nav nav a { padding: 12px 0; }
+  .btn { font-size: 16px; padding: 12px 22px; }
+  .hero .wrap { padding-top: 40px; padding-bottom: 56px; }
+  .wa-float { width: 54px; height: 54px; right: 14px; bottom: 14px; }
+}

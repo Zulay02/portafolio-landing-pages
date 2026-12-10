@@ -11,6 +11,23 @@ if (year) {
   year.textContent = new Date().getFullYear();
 }
 
+// 1b. Menú plegable en el celular
+const cabecera = document.querySelector('.site-header');
+const botonMenu = document.querySelector('.menu-toggle');
+if (cabecera && botonMenu) {
+  botonMenu.addEventListener('click', function () {
+    const abierto = cabecera.classList.toggle('open');
+    botonMenu.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+  // Al tocar un enlace del menú, se cierra
+  cabecera.querySelectorAll('.nav a').forEach(function (enlace) {
+    enlace.addEventListener('click', function () {
+      cabecera.classList.remove('open');
+      botonMenu.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+
 // 2. Las secciones aparecen suavemente al bajar por la página
 const secciones = document.querySelectorAll('.reveal');
 if ('IntersectionObserver' in window) {

@@ -285,6 +285,14 @@ input:focus, select:focus, textarea:focus {
 .pie strong { color: #FFFFFF; font-family: Montserrat, sans-serif; font-size: 17px; }
 .pie a { color: #FFFFFF; }
 .pie p { margin-top: 6px; }
+.pie-llamado {
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid #2E4370;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+}
+.pie-llamado p { margin: 0; font-family: Montserrat, sans-serif; font-weight: 700; font-size: 20px; color: #FFFFFF; }
+.pie .pie-llamado a { color: #FFFFFF; }
 .pie-nota { margin-top: 20px; font-size: 14px; color: #D1D5DB; }
 
 /* ---------- Botón flotante de WhatsApp ---------- */

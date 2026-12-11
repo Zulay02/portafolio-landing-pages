@@ -9,8 +9,9 @@ Páginas de muestra para negocios de Chinácota (Norte de Santander), diseñadas
 - **El Antojo Express**: comidas rápidas con menú filtrable y domicilios → `comidas-rapidas/`
 - **Luna Accesorios**: tienda de accesorios con catálogo por categorías → `accesorios/`
 - **Asesoría Tributaria Norte**: asesor tributario con planes y formulario a WhatsApp → `asesor-tributario/`
+- **Gestoría Arias** (cliente real): gestor inmobiliario, tributario y de trámites en Chinácota → `gestoria-arias/`
 
-Son negocios de ejemplo. Los precios, horarios y teléfonos son ficticios.
+Son negocios de ejemplo, con precios, horarios y teléfonos ficticios, salvo Gestoría Arias, que es un negocio real.
 
 ## Estructura
 
@@ -25,7 +26,8 @@ portafolio-landing-pages/
 ├── hotel/
 ├── comidas-rapidas/
 ├── accesorios/
-└── asesor-tributario/      (todas con index.html, css/styles.css y js/main.js)
+├── asesor-tributario/
+└── gestoria-arias/         (todas con index.html, css/styles.css y js/main.js)
 ```
 
 ## Tecnologías
